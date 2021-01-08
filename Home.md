@@ -9,3 +9,6 @@
    a. If using the jar file, import it as a library <br/>
    b. If using the source code just copy the folder into you project <br/>
 
+### Building your first network
+First things first you need to initialize a instance of the neural network class and specify the amount of incoming inputs: <br/> 
+NeuralNetwork nn = new NeuralNetwork("number of inputs")
