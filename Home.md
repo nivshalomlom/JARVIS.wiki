@@ -16,6 +16,4 @@ First things first you need to initialize a instance of the neural network class
 // For example this is a neural network that expects a double array with 13 elements
 NeuralNetwork nn = new NeuralNetwork(13)
 ```
-Next thing on the list is adding layers and building your network. <br/>
-There are many layer types and the first one ill show here is the dense layer type.
 #### Adding layers
