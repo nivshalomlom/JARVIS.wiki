@@ -11,4 +11,6 @@
 
 ### Building your first network
 First things first you need to initialize a instance of the neural network class and specify the amount of incoming inputs: <br/> 
+```java
 NeuralNetwork nn = new NeuralNetwork("number of inputs")
+```
