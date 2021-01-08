@@ -24,3 +24,27 @@ Or in a graphical way: <br/>
 
 
 <a href="https://imgur.com/UaoTf2M"><img src="https://i.imgur.com/UaoTf2M.png" title="source: imgur.com" /></a>
+
+
+
+The layer preforms the given transformation on a given input vector: <br/>
+<br/>
+X - inputs vector <br/>
+W - weight matrix <br/>
+B - bias term <br/>
+a - layer output <br/>
+<br/>
+a = W * X + B <br/>
+<br/>
+For example the image depicts a dense layer with 4 inputs and 3 outputs, and for that layer: <br/>
+<br/>
+W: <br/>
+[w0, w1, w2,  w3] <br/>
+[w4, w5, w6,  w7] <br/>
+[w8, w9, w10, w11] <br/>
+wi - is a random normally distributed number <br/>
+<br/>
+B: <br/>
+[b0] <br/>
+[b1] <br/>
+[b2] <br/>
