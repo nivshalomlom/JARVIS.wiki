@@ -39,9 +39,7 @@ a = W * X + B <br/>
 For example the image depicts a dense layer with 4 inputs and 3 outputs, and for that layer: <br/>
 <br/>
 W: <br/>
-[w0, w1, w2,  w3] <br/>
-[w4, w5, w6,  w7] <br/>
-[w8, w9, w10, w11] <br/>
+<a href="https://imgur.com/s4c3SE2"><img src="https://i.imgur.com/s4c3SE2.png" title="source: imgur.com" /></a>
 wi - is a random normally distributed number <br/>
 <br/>
 B: <br/>
