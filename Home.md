@@ -1,8 +1,8 @@
-### Welcome to the JARVIS wiki!
+# Welcome to the JARVIS wiki!
 
 ## Quick start guide
 
-# Set up guide:
+### Set up guide:
 1. Open your IDE of choice <br/>
 2. Open a new / existing project <br/>
 3. Add the JARVIS library into your project: <br/>
