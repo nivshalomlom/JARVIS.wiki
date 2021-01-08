@@ -20,3 +20,7 @@ There are many layer types and the first one ill show here is the dense layer ty
 #### Dense layer
 A dense layer can be expressed in a mathematical way: a = W * X + B <br/>
 Or in a graphical way: <br/>
+
+
+
+<a href="https://imgur.com/UaoTf2M"><img src="https://i.imgur.com/UaoTf2M.png" title="source: imgur.com" /></a>
