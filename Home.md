@@ -22,6 +22,7 @@ A neural network has many types of layers
 A dense layer gets as input a vector X(the input) multiplies it by the weight matrix(W) <br/>
 and adds the bias term(b) and sends the computed vector z (z = W * X + b) into a non linear function (activation, called the activation function) <br/>
 and outputs the result. <br/>
+<br/>
 Some anecdotes:
 * W, b are learned during the training process, the activation function is chosen by the user while adding the layer <br/>
 * A dense layer can be showed visually by this illustration: <br/>
