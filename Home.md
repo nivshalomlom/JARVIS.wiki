@@ -17,3 +17,5 @@ First things first you need to initialize a instance of the neural network class
 NeuralNetwork nn = new NeuralNetwork(13)
 ```
 #### Adding layers
+A neural network has many types of layers
+##### 1. Dense layers
