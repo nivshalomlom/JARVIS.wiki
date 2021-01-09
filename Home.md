@@ -24,6 +24,6 @@ and adds the bias term(b) and sends the computed vector z (z = W * X + b) into a
 and outputs the result. <br/>
 <br/>
 Some anecdotes:
-* Note: W, b are learned during the training process, the activation function is chosen by the user while adding the layer <br/>
-* Note2: A dense layer can be showed visually by this illustration: <br/>
+* W, b are learned during the training process, the activation function is chosen by the user while adding the layer <br/>
+* A dense layer can be showed visually by this illustration: <br/>
 <a href="https://imgur.com/UaoTf2M"><img src="https://i.imgur.com/UaoTf2M.png" title="source: imgur.com" /></a>
