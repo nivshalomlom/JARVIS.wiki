@@ -86,5 +86,5 @@ NeuralNetwork xor = new NeuralNetwork(2)
 ```
 
 When training those 2 network the one with batch norm will learn the xor operation approximately 20 times faster! 
-* with batch norm: 100 epochs(iterations over the dataset) <br/>
+* with batch norm: 100-150 epochs(iterations over the dataset) <br/>
   without: 2000 epochs   
