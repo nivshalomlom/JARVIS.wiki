@@ -104,3 +104,4 @@ NeuralNetwork nn = new NeuralNetwork(13)
     // Meaning there is a 30% chance a input element will be dropped
     .addDropOutLayer(0.7);
 ```
+#### Training your network
