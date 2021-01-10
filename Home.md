@@ -60,6 +60,27 @@ NeuralNetwork nn = new NeuralNetwork(13)
 ###### Why is this useful?
 Lets look at 2 network examples:
 * Without batch norm
+```java
+// Create a network to learn the xor operation
+// Xor has 2 inputs so the network has 2 inputs
+NeuralNetwork xor = new NeuralNetwork(2)
+    // Add dense layer with TANH activation to go from 2 inputs to 2 outputs
+    .addDenseLayer(2, ActivationFunction.TANH)
+    // Add dense layer with TANH activation to go from 2 inputs to 1 outputs
+    // And this is the network output
+    .addDenseLayer(1, ActivationFunction.TANH);
+```
 
 # With batch norm
 ```java
+// Create a network to learn the xor operation
+// Xor has 2 inputs so the network has 2 inputs
+NeuralNetwork xor = new NeuralNetwork(2)
+    // Add batch norm layer
+    .addBatchNormalizationLayer()
+    // Add dense layer with TANH activation to go from 2 inputs to 2 outputs
+    .addDenseLayer(2, ActivationFunction.TANH)
+    // Add dense layer with TANH activation to go from 2 inputs to 1 outputs
+    // And this is the network output
+    .addDenseLayer(1, ActivationFunction.TANH);
+```
