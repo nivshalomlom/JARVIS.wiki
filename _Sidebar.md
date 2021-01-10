@@ -5,3 +5,4 @@
     * [Dense layers](https://github.com/nivshalomlom/JARVIS/wiki#1-dense-layers-a--activationw--x--b) <br/>
     * [Batch normalization layers](https://github.com/nivshalomlom/JARVIS/wiki#2-batch-normalization-layer-a--gamma--x---mean--variance--beta) <br/> 
     * [Dropout layers](https://github.com/nivshalomlom/JARVIS/wiki#dropout-layers) <br/>
+* #### [Training your network](https://github.com/nivshalomlom/JARVIS/wiki#training-your-network)
