@@ -17,7 +17,8 @@ First things first you need to initialize a instance of the neural network class
 NeuralNetwork nn = new NeuralNetwork(13)
 ```
 #### Adding layers
-A neural network has many types of layers
+A neural network has many types of layers, when building a network you are basically stacking layers for the data to go through
+input -> layer1 -> layer2 -> ..... -> output 
 ##### 1. Dense layers: a = activation(W * X + b)
 A dense layer gets as input a vector X(the input) multiplies it by the weight matrix(W) <br/>
 and adds the bias term(b) and sends the computed vector z (z = W * X + b) into a non linear function (activation, called the activation function) <br/>
