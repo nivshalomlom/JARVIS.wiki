@@ -94,4 +94,13 @@ For example for p = 0.5 and X = [1, 2, 3, 4] the input may be Dropout(X) = [0, 2
 
 Some clarification:
 * Because the process is random it is not possible to know the exact output 
-* Dropout layers are used to prevent the network from relying too much on specific input elements  
+* Dropout layers are used to prevent the network from relying too much on specific input elements
+
+###### Adding a dropout layer to a network
+```java
+// Creating a network with 13 inputs
+NeuralNetwork nn = new NeuralNetwork(13)
+    // Adding a dropout layer to the network with with p = 0.7
+    // Meaning there is a 30% chance a input element will be dropped
+    .addDropOutLayer(0.7);
+```
