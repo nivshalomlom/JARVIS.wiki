@@ -88,7 +88,7 @@ NeuralNetwork xor = new NeuralNetwork(2)
 When training those 2 network the one with batch norm will learn the xor operation approximately 20 times faster! 
 * with batch norm: 100-150 epochs(iterations over the dataset) <br/>
   without: 2000 epochs
-##### Dropout layers
+##### 3. Dropout layers
 A dropout layer randomly drops inputs with probability p and divides the others with 1 - p (p is given when initializing) <br/>
 For example for p = 0.5 and X = [1, 2, 3, 4] the input may be Dropout(X) = [0, 2 / (1 - 0.5), 3 / (1 - 0.5), 0] <br/>
 
@@ -104,4 +104,11 @@ NeuralNetwork nn = new NeuralNetwork(13)
     // Meaning there is a 30% chance a input element will be dropped
     .addDropOutLayer(0.7);
 ```
+##### 4. Convolution layers
+WIP
+##### 5. Max pooling layers
+WIP
+##### 6. Average pooling layers
+WIP
 #### Training your network
+WIP
