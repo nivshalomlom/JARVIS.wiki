@@ -30,6 +30,7 @@ Some clarification:
   In this image each line that connects a input node to a output node has a value(weight) and a output is computed by <br/>
   computing the weighted sum of all the inputs leading in <br/>
   For example to compute the 1st output in the picture above is computed: x0 * w00 + x1 * w01 + x2 * w02 + x3 * w03
+* the purpose of the activation function is to add non-linearity to the neural network, for more info on specific activation functions refer to the section on activation functions in this guide
 ###### Adding a dense layer to a network
 ```java
 // Creating a network with 13 inputs
