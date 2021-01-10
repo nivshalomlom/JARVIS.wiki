@@ -30,3 +30,12 @@ Some clarification:
   In this image each line that connects a input node to a output node has a value(weight) and a output is computed by <br/>
   computing the weighted sum of all the inputs leading in <br/>
   For example to compute the 1st output in the picture above is computed: x0 * w00 + x1 * w01 + x2 * w02 + x3 * w03
+
+```java
+// Creating a network with 13 inputs
+NeuralNetwork nn = new NeuralNetwork(13)
+    // Adding a dense layer that receives the 13 inputs and transforms them into 10 outputs
+    // And sends them to the RELU activation function
+    // Note: RELU(x) = max(0, x)
+    .addDenseLayer(10, ActivationFunction.RELU);
+```
