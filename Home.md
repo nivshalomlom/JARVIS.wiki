@@ -43,8 +43,16 @@ NeuralNetwork nn = new NeuralNetwork(13)
 ##### Batch normalization layer: a = gamma * ((X - mean) / variance) + beta
 A batch normalization layer (bath norm in short) receives a input vector X, and normalizes is to be in [-1, 1] <br/>
 Then shifts it according to the learnable parameters beta, gamma to be between [-gamma + beta, gamma + beta] <br/>
+
 Some clarification:
 * beta, gamma, mean, variance are all learned during the training process
 * This layer's output dimensions are the same as its input dimensions
 * beta, gamma are basically the new mean and variance that the network thinks will help it learn faster
 * batch norm is a data regularization technique, many other exist like L1, L2 regularization etc..., this is the one I choose to implement
+###### Adding a batch norm layer to a network
+```java
+// Creating a network with 13 inputs
+NeuralNetwork nn = new NeuralNetwork(13)
+    // Adding a batch norm layer to the network
+    .addBatchNormalizationLayer();
+```
