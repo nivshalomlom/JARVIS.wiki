@@ -1,0 +1,1 @@
+[Set up guide](https://github.com/nivshalomlom/JARVIS/wiki#set-up-guide)
