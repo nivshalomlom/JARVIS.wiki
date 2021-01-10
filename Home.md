@@ -57,3 +57,9 @@ NeuralNetwork nn = new NeuralNetwork(13)
     // Adding a batch norm layer to the network
     .addBatchNormalizationLayer();
 ```
+###### Why is this useful?
+Lets look at 2 network examples:
+* Without batch norm
+
+# With batch norm
+```java
