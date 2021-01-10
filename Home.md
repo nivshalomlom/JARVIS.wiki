@@ -41,8 +41,8 @@ NeuralNetwork nn = new NeuralNetwork(13)
     // Note: RELU(x) = max(0, x)
     .addDenseLayer(10, ActivationFunction.RELU);
 ```
-##### Batch normalization layer: a = gamma * ((X - mean) / variance) + beta
-A batch normalization layer (bath norm in short) receives a input vector X, and normalizes is to be in [-1, 1] <br/>
+##### 2. Batch normalization layer: a = gamma * ((X - mean) / variance) + beta
+A batch normalization layer (bath norm in short) receives a input vector X, and normalizes it to be in [-1, 1] <br/>
 Then shifts it according to the learnable parameters beta, gamma to be between [-gamma + beta, gamma + beta] <br/>
 
 Some clarification:
