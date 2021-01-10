@@ -71,7 +71,7 @@ NeuralNetwork xor = new NeuralNetwork(2)
     .addDenseLayer(1, ActivationFunction.TANH);
 ```
 
-# With batch norm
+* With batch norm
 ```java
 // Create a network to learn the xor operation
 // Xor has 2 inputs so the network has 2 inputs
