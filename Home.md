@@ -26,7 +26,7 @@ and outputs the result. <br/>
 <br/>
 Some clarification:
 * W, b are learned during the training process, the activation function is chosen by the user while adding the layer <br/>
-* A dense layer can be showed visually by this illustration: <br/>
+* A dense layer can be showen visually by this illustration: <br/>
 <a href="https://imgur.com/UaoTf2M"><img src="https://i.imgur.com/UaoTf2M.png" title="source: imgur.com" /></a> <br/>
   In this image each line that connects a input node to a output node has a value(weight) and a output is computed by <br/>
   computing the weighted sum of all the inputs leading in <br/>
